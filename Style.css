@@ -1,0 +1,44 @@
+/* General reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff8f8;
+    color: #333;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #b3003c;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd6d6;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #b3003c;
+    font-size: 2.5em;
+}
+
+/* Paragraph */
+p {
+    text-align: center;
+    font-size: 1.2em;
+    margin: 20px;
+}
+
+/* Button style */
